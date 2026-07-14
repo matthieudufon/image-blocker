@@ -1,0 +1,70 @@
+body {
+    width: 220px;
+    padding: 12px;
+    font-family: sans-serif;
+}
+
+h2 {
+    margin-top: 0;
+}
+
+.languages {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-bottom: 15px;
+}
+
+.lang-button {
+    font-size: 1.4rem;
+    border: none;
+    background: none;
+    cursor: pointer;
+    transition: transform .15s;
+}
+
+.lang-button:hover {
+    transform: scale(1.2);
+}
+
+.lang-button.active {
+    outline: 2px solid #4A90E2;
+    border-radius: 4px;
+}
+
+.conf, .toggle {
+    width: 100%;
+    border: none;
+    line-height: 2.5;
+    padding: 0 20px;
+    font-size: 1rem;
+    text-align: center;
+    border-radius: 10px;
+    cursor: pointer;
+    color: white;
+    margin: 2px;
+}
+
+.conf {
+    background-color: #a7a7a7;
+}
+
+.conf:hover {
+    background-color: #686868;
+}
+
+.toggle.enabled {
+    background-color: #59c286;
+}
+
+.toggle.enabled:hover {
+    background-color: #308a58;
+}
+
+.toggle.disabled {
+    background-color: #d65e51;
+}
+
+.toggle.disabled:hover {
+    background-color: #c43e32;
+}

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="utf-8">
+        <link rel="stylesheet" href="options.css">
+    </head>
+    <body>
+        <h1 id="options-title"></h1>
+
+        <div class="mode-selector">
+            <label class="switch">
+                <input type="checkbox" id="mode-switch">
+                <span class="slider"></span>
+            </label>
+            <label for="mode-switch" id="mode-label"></label>
+        </div>
+
+        <div>
+            <p id="add-info"></p>
+            <input id="pattern"type="text">
+            <button id="add"></button>
+            <ul id="domains"></ul>
+        </div>
+
+        <button id="save"></button>
+
+        <script src="../lib/i18n.js"></script>
+        <script src="options.js"></script>
+    </body>
+</html>
